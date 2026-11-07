@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <!-- ANIMATED TYPING HEADER -->
 <a href="https://nitin-rawat-portfolio.vercel.app/">
@@ -7,9 +7,10 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2500&pause=800&color=FFB347&center=true&vCenter=true&multiline=true&width=700&height=50&lines=Systems+Builder+%7C+Backend+%26+DSA+Nerd+%7C+B.Tech+CSE+%2728" alt="subtitle" />
 
+**Third-year CSE student focused on backend, systems programming and concurrency, currently building PayLock. Looking for a backend or full-stack SWE internship.**
+
 <br/>
 
-<!-- BADGES ROW -->
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-nitin--rawat.vercel.app-00FFD1?style=for-the-badge&labelColor=0D1117)](https://nitin-rawat-portfolio.vercel.app/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-640%2B_·_1800%2B_Rating-FFA116?style=for-the-badge&logo=leetcode&logoColor=black&labelColor=0D1117)](https://leetcode.com/u/Nitin_Rwt2326/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Nitin_Rawat-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117)](https://www.linkedin.com/in/nitin-rawat-477382312/)
@@ -17,7 +18,6 @@
 
 <br/>
 
-<!-- PROFILE VIEWS & STATS PILLS -->
 ![Profile Views](https://komarev.com/ghpvc/?username=nitinrwt22&color=00FFD1&style=flat-square&label=Profile+Views)
 ![GitHub followers](https://img.shields.io/github/followers/nitinrwt22?color=FFB347&style=flat-square&label=Followers)
 
@@ -29,11 +29,11 @@
 
 <div align="center">
 
-```
+```text
 ╔══════════════════════════════════════════════════════════════════════╗
 ║                                                                      ║
 ║   $ whoami                                                           ║
-║   > Nitin Rawat — 2nd Year CSE @ Graphic Era Hill University         ║
+║   > Nitin Rawat — 3rd Year CSE @ Graphic Era Hill University         ║
 ║                                                                      ║
 ║   $ cat mission.txt                                                  ║
 ║   > Build systems that scale. Ship fast. Think in algorithms.        ║
@@ -54,12 +54,13 @@
 name        : Nitin Rawat
 university  : Graphic Era Hill University, Dehradun
 degree      : B.Tech CSE · 2024–2028
+year        : Third Year
 cgpa        : 8.78
 school      : Army Public School, Clement Town, Dehradun · XII CBSE · 88.6%
 location    : Dehradun, India 🇮🇳
-focus       : [ Systems Programming, Backend Dev, DSA, Concurrency ]
-currently   : [ Building PayLock, Grinding LeetCode, Shipping Projects ]
-looking_for : SWE Internship · Backend · Full-Stack
+focus       : [ Backend Engineering, Systems Programming, Concurrency, DSA ]
+currently   : [ Building PayLock, Revising DSA, Exploring Systems Design ]
+looking_for : Backend / Full-Stack SWE Internship
 ```
 
 ---
@@ -74,7 +75,7 @@ looking_for : SWE Internship · Backend · Full-Stack
 
 <div align="left">
 
-```
+```text
   ┌─────────┐     ┌──────────────┐     ┌─────────────┐
   │  CLIENT │────►│  REST API    │────►│   MySQL DB  │
   └─────────┘     │  (Node.js)   │     └──────┬──────┘
@@ -86,7 +87,7 @@ looking_for : SWE Internship · Backend · Full-Stack
                   └──────────────┘     └─────────────┘
 ```
 
-> **_A production-grade concurrent payment backend integrating a C++ transaction engine with a Node.js REST layer — engineered to handle simultaneous requests without a single race condition._**
+> **_A concurrent payment backend integrating a C++ transaction engine with a Node.js REST layer, designed to handle simultaneous requests while maintaining transaction consistency and data integrity._**
 
 </div>
 
@@ -97,10 +98,12 @@ looking_for : SWE Internship · Backend · Full-Stack
 
 | Feature | Implementation | Detail |
 |---|---|---|
-| Concurrent transactions | Mutexes + atomic operations | Zero race conditions under load |
-| Data integrity | ACID properties + DB constraints | Consistent state guaranteed |
+| Concurrent transactions | Mutexes + atomic operations | Synchronization of shared resources |
+| Data integrity | ACID properties + DB constraints | Consistent transaction state |
+| Lock management | Shared and Exclusive locks + 2PL | Controlled resource access |
+| Deadlock handling | Wait-For Graph + DFS | Detection and recovery |
 | API layer | REST (Node.js / Express) | Transaction record management |
-| Backend engine | C++ with concurrency primitives | High-throughput request handling |
+| Backend engine | C++ concurrency primitives | Multithreaded transaction processing |
 
 [![View Repo](https://img.shields.io/badge/GitHub-PayLock-00FFD1?style=flat-square&logo=github&logoColor=black)](https://github.com/nitinrwt22/PayLock)
 
@@ -110,7 +113,7 @@ looking_for : SWE Internship · Backend · Full-Stack
 
 ### 📊 CodeMaster — C Code Analyzer & Symbol Browser
 
-```
+```text
   ╔══════╗   ╔═══════╗   ╔══════╗   ╔══════════╗
   ║ SRC  ║──►║ LEXER ║──►║  AST ║──►║ REACT UI ║
   ╚══════╝   ╚═══════╝   ╚══╦═══╝   ╚══════════╝
@@ -144,7 +147,7 @@ looking_for : SWE Internship · Backend · Full-Stack
 
 ### 🏧 ATM Route Optimizer
 
-```
+```text
   ┌──────────────────────────────────────┐
   │  [₹ATM01] [₹ATM02] ··· [₹ATMnn]    │
   │       ↓  Priority Queue (Min-Heap)  │
@@ -177,7 +180,7 @@ looking_for : SWE Internship · Backend · Full-Stack
 
 ### 📚 CramRoom — Collaborative Exam Prep Platform
 
-```
+```text
   ┌──────────────────────────────────────────┐
   │  [USER] ──► JWT Auth ──► [SESSION]       │
   │      ↕ WebSocket (pin · react · chat)   │
@@ -254,7 +257,7 @@ looking_for : SWE Internship · Backend · Full-Stack
 
 ## 🏆 Achievements
 
-```
+```text
  ACHIEVEMENT LOG ─────────────────────────────────────────────────────────
                                                                           
   🥇  FINALIST   │ HACK4DELHI @ NSUT Delhi                               
@@ -266,7 +269,7 @@ looking_for : SWE Internship · Backend · Full-Stack
   🧠  LEETCODE   │ 640+ problems solved · 1800+ contest rating           
                   │ → leetcode.com/u/Nitin_Rwt2326                       
                                                                           
-  📦  SHIPPING   │ 4 production-grade projects built from scratch        
+  📦  SHIPPING   │ 4 projects built from scratch                           
                                                                           
   🎓  ACADEMICS  │ CGPA 8.78 · B.Tech CSE · Graphic Era Hill University  
                   │ 88.6% · CBSE Class XII · Army Public School          
@@ -294,10 +297,11 @@ looking_for : SWE Internship · Backend · Full-Stack
 
 <div align="center">
 
-```
+```text
 ┌─────────────────────────────────────────────────────────────────┐
-│  I'm open to internship opportunities, collaborations,          │
-│  and interesting systems problems. Let's build something real.  │
+│  I'm actively looking for Backend / Full-Stack SWE internships. │
+│  Open to collaborations and interesting systems problems.       │
+│  Let's build something real.                                     │
 └─────────────────────────────────────────────────────────────────┘
 ```
 
